@@ -53,4 +53,3 @@ if we were to start these nodes with rosrun on the command line, it would look l
 `rosrun turtlesim turtle_teleop_key`   
 
 
-#More on Nodes
