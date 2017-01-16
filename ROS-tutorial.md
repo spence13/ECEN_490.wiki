@@ -19,7 +19,7 @@ We may only need one workspace and we already created it so we might not have to
 ##create the package
 `catkin_create_pkg <name of package> [depends1] [depends2] [depends3]`      
 -> call this while in src folder   
--> creates a package.xml and CMakeLists.txt   
+-> creates a package.xml and CMakeLists.txt files   
 -> puts dependencies in package.xml   
 -> ex. of dependencies are rospy or roscpp
 
