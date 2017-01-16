@@ -44,11 +44,11 @@ Oftentimes you will need to run multiple nodes all at once. Rather than start up
        <node pkg="turtlesim" name="key" type="turtle_teleop_key"/>   
     </launch>    
 
-all launch file begin and end with the those same two lines with the word "launch"
-in this particular launch file we started a turtlesim node and then a teleop key node.
+-> All launch files begin and end with the those same two lines with the word "launch".  
+-> In this particular launch file we started a turtlesim_node and then a turtle_teleop_key node.
 
 
-if we were to start these node with rosrun the commands would look like this   
+if we were to start these nodes with rosrun, the commands would look like this   
 `rosrun turtlesim turtlesim_node`   
 `rosrun turtlesim turtle_teleop_key`   
 
