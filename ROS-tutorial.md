@@ -25,7 +25,7 @@ We may only need one workspace and we already created it so we might not have to
 
 ##running nodes in a package
 `rosrun <package name> <node name>`
--> command for starting up a single node
+-> command for starting up a single node   
 a single package can contain multiple nodes. for example we could have an AI package that contains a block_hit node and a track_ball node. starting these nodes would look like this
 
 `rosrun AI block_hit`
