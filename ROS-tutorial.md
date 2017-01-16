@@ -26,14 +26,14 @@ We may only need one workspace and we already created it so we might not have to
 ##running nodes in a package
 `rosrun <package name> <node name>`   
 -> command for starting up a single node   
--> a single package can contain multiple nodes. for example we could have an AI package that contains a block_hit node and a track_ball node. starting these nodes would look like this
+-> A single package can contain multiple nodes. For example we could have an AI package that contains a block_hit node and a track_ball node. Starting these nodes would look like this:
 
 `rosrun AI block_hit`   
 `rosrun AI track_ball`
 
 
 #Launch Files
-Oftentimes you will need to run multiple nodes all at once. Rather than start up each individual node with a separate rosrun command, you can put the commands to run the nodes in what is called a launch file. executing this launch file will then immediately start all the nodes in it
+Oftentimes you will need to run multiple nodes all at once. Rather than start up each individual node with a separate rosrun command, you can put the commands to run the nodes in what is called a launch file. Executing this launch file will then immediately start all the nodes in it
 
 `roslaunch [package] [filename.launch]`   
 -> command to run a launch file. Make sure launch files have a .launch extension
