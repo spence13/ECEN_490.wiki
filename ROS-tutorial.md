@@ -35,4 +35,13 @@ We may only need one workspace and we already created it so we might not have to
 #Launch Files
 Oftentimes you will need to run multiple nodes all at once. Rather than start up each individual node with a separate rosrun command, you can put the commands to run the nodes in what is called a launch file. executing this launch file will then immediately start all the nodes in it
 
+`roslaunch [package] [filename.launch]`   
+-> command to run a launch file. Make sure launch files have a .launch extension
+
+###Launch File contents   
+    <launch>
+    <node pkg="turtlesim" name="sim" type="turtlesim_node"/>
+    <node pkg="turtlesim" name="sim" type="turtle_teleop_key"/>
+    <launch>
+
 #More on Nodes
