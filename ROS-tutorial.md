@@ -46,10 +46,7 @@ Oftentimes you will need to run multiple nodes all at once. Rather than start up
 
 all launch file begin and end with the those same two lines with the word "launch"
 in this particular launch file we started a turtlesim node and then a teleop key node.
-the lines to start a node contain 3 pieces of info:   
-1) package that the node is in
-2) what you will name the node (in this case sim and key)
-3) the actual name of the node
+
 
 if we were to start these node with rosrun the commands would look like this   
 `rosrun turtlesim turtlesim_node`   
