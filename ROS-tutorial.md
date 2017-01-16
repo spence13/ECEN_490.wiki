@@ -12,9 +12,9 @@ We may only need one workspace and we already created it so we might not have to
 
 
 #Packages    
-- Packages contain nodes that are similar in functionality
-- all Mcthuggets nodes were in the same package named McThugget
-- we could do this or have multiple packages to organize our nodes, for example an AI package that contains all nodes dealing with AI. A position package that contains nodes dealing with robot positioning etc.
+-> Packages contain nodes that are similar in functionality
+-> all Mcthuggets nodes were in the same package named McThugget
+-> we could do this or have multiple packages to organize our nodes, for example an AI package that contains all nodes dealing with AI. A position package that contains nodes dealing with robot positioning etc.
 
 ##create the package
 - `catkin_create_pkg <name of package> [depends1] [depends2] [depends3]`   
