@@ -33,6 +33,6 @@ We may only need one workspace and we already created it so we might not have to
 
 
 #Launch Files
-Oftentimes you will need to run multiple nodes all at once. Rather than start up each individual node with a separate rosrun command, you can put the commands to run the nodes in what is called a launch file. executing this launch will then immediately start all the nodes in it
+Oftentimes you will need to run multiple nodes all at once. Rather than start up each individual node with a separate rosrun command, you can put the commands to run the nodes in what is called a launch file. executing this launch file will then immediately start all the nodes in it
 
 #More on Nodes
