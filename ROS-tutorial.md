@@ -17,7 +17,7 @@ We may only need one workspace and we already created it so we might not have to
 - we could do this or have multiple packages to organize our nodes, for example an AI package that contains all nodes dealing with AI. A position package that contains nodes dealing with robot positioning etc.
 
 ##create the package
-`catkin_create_pkg <name of package> [depends1] [depends2] [depends3]`
+`catkin_create_pkg <name of package> [depends1] [depends2] [depends3]`   
 -> call this while in src folder
 -> creates a package.xml and CMakeLists.txt
 -> puts dependencies in package.xml
