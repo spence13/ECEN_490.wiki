@@ -12,8 +12,8 @@ We may only need one workspace and we already created it so we might not have to
 
 
 #Packages    
--> Packages contain nodes that are similar in functionality
--> all Mcthuggets nodes were in the same package named McThugget
+-> Packages contain nodes that are similar in functionality   
+-> all Mcthuggets nodes were in the same package named McThugget   
 -> we could do this or have multiple packages to organize our nodes, for example an AI package that contains all nodes dealing with AI. A position package that contains nodes dealing with robot positioning etc.
 
 ##create the package
