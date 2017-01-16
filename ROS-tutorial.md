@@ -44,7 +44,7 @@ Oftentimes you will need to run multiple nodes all at once. Rather than start up
        <node pkg="turtlesim" name="key" type="turtle_teleop_key"/>   
     </launch>    
 
--> All launch files begin and end with the those same two lines with the word "launch".  
+-> All launch files begin and end with those same two lines with the word "launch".  
 -> In this particular launch file we started a turtlesim_node and then a turtle_teleop_key node.
 
 
