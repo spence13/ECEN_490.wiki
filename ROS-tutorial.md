@@ -48,7 +48,7 @@ Oftentimes you will need to run multiple nodes all at once. Rather than start up
 -> In this particular launch file we started a turtlesim_node and then a turtle_teleop_key node.
 
 
-if we were to start these nodes with rosrun, the commands would look like this   
+if we were to start these nodes with rosrun on the command line, it would look like this   
 `rosrun turtlesim turtlesim_node`   
 `rosrun turtlesim turtle_teleop_key`   
 
