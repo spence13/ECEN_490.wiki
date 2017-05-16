@@ -18,7 +18,7 @@ Not all systems require all three components, and you will learn about each one 
 From Wikipedia, "A PID controller continuously calculates an 'error value' as the difference between a measured variable and a desired setpoint." In other words, it is how we get an autonomous vehicle to move from one point to another.
 
 The equation looks like this
- !File:Capture.png
+ !Capture.png
 You can see the three coefficients, K, each multiplied by an error value, e(t)
 
 P -> accounts for present values of error
